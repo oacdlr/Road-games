@@ -1,0 +1,7 @@
+.swrap { flex: 1; min-height: 0; display: grid; place-items: center; padding: 6px; }
+.scanvas { border-radius: 12px; box-shadow: 0 8px 26px #0008; touch-action: none; }
+.sdpad { display: grid; grid-template-columns: repeat(3, 64px); grid-template-rows: repeat(2, 52px); gap: 6px; justify-content: center; padding: 6px 0 12px; grid-template-areas: '. up .' 'left down right'; }
+.sdpad[hidden] { display: none; }
+.sd { border: none; border-radius: 14px; background: var(--panel2); font-size: 20px; }
+.sd:active { background: var(--accent); }
+.sd.up { grid-area: up; } .sd.left { grid-area: left; } .sd.right { grid-area: right; } .sd.down { grid-area: down; }

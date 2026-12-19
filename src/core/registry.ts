@@ -18,6 +18,7 @@ import checkers from '../games/checkers/meta';
 import mancala from '../games/mancala/meta';
 import minesweeper from '../games/minesweeper/meta';
 import sudoku from '../games/sudoku/meta';
+import snake from '../games/snake/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -30,6 +31,7 @@ export const GAMES: RegistryEntry[] = [
   { ...g2048, load: () => import('../games/g2048/index') },
   { ...minesweeper, load: () => import('../games/minesweeper/index') },
   { ...sudoku, load: () => import('../games/sudoku/index') },
+  { ...snake, load: () => import('../games/snake/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];
