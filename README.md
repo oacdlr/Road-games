@@ -29,6 +29,9 @@ home screen, and every game works on the bus with no connection.
 | 💣 Minesweeper | Puzzle | 3 sizes, long-press to flag, chording, best times |
 | 9️⃣ Sudoku | Puzzle | Generator with 4 levels (unique solutions), notes, hints |
 | 🐍 Snake | Arcade | Swipe or D-pad, wrap/walls, 3 speeds |
+| 🌼 Sprout Siege | Action | Lane defense: 10 levels, 7 defenders, 6 enemy types, boss wave |
+| 🍳 Kitchen Kerfuffle | Action | Cooking rush: chop / cook / plate / serve, 2½-min rounds, stars, 4 unlockable kitchens |
+| 🦔 Critter Clash | Action | Creature battler: 18 critters, 9 types, status effects, 8-trainer ladder, quick battle, secret-team pass & play |
 <!-- GAMES:END -->
 
 ## Develop

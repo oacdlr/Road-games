@@ -43,7 +43,11 @@ export function create(ctx: GameContext): Game {
   }
 
   function resize() {
-    const r = fieldWrap.getBoundingClientRect();
+    const cs = getComputedStyle(fieldWrap);
+    const r = {
+      width: fieldWrap.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight),
+      height: fieldWrap.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom),
+    };
     const dpr = window.devicePixelRatio || 1;
     portrait = r.height >= r.width * 0.9;
     // Field spans COLS + 1 cells along the lane (extra room for bees and entering enemies).
