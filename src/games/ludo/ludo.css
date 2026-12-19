@@ -1,0 +1,29 @@
+.lboard { position: relative; border-radius: 14px; overflow: hidden; background: #f4f1ea; box-shadow: 0 8px 26px #0008; }
+.lgrid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(15, 1fr); grid-template-rows: repeat(15, 1fr); }
+.lc { border: .5px solid #c9c2b3; background: #fff; position: relative; }
+.lc.safe::after { content: '★'; position: absolute; inset: 0; display: grid; place-items: center; color: #b8ae9c; font-size: 4.2cqmin; }
+.lboard { container-type: size; }
+.c0 { --c: #e63946; --c2: #ffb3ba; }
+.c1 { --c: #2a9d8f; --c2: #a8e6cf; }
+.c2 { --c: #f4b400; --c2: #ffe7a0; }
+.c3 { --c: #3a86ff; --c2: #b3d1ff; }
+.lc.home, .lc.start { background: var(--c); }
+.lc.start::after { content: '➜'; position: absolute; inset: 0; display: grid; place-items: center; color: #fff; font-size: 4cqmin; }
+.lbase { background: var(--c); display: grid; place-items: center; }
+.lbase-in { width: 68%; height: 68%; background: #fff; border-radius: 16%; display: grid; grid-template-columns: 1fr 1fr; place-items: center; }
+.lbase-in i { width: 55%; aspect-ratio: 1; border-radius: 50%; background: var(--c2); }
+.lcenter { background: conic-gradient(from 45deg, #f4b400 0 25%, #3a86ff 0 50%, #e63946 0 75%, #2a9d8f 0); }
+.ltokens { position: absolute; inset: 0; pointer-events: none; }
+.ltok { position: absolute; width: calc(100% / 15 * .82); aspect-ratio: 1; border-radius: 50%; border: 2px solid #fff; background: radial-gradient(circle at 35% 30%, #ffffffaa, var(--c) 45%); box-shadow: 0 2px 3px #0008; transform: translate(-50%, -50%) scale(var(--sc, 1)); transition: left .1s linear, top .1s linear; pointer-events: auto; padding: 0; }
+.ltok.legal { animation: lpulse .7s ease-in-out infinite alternate; z-index: 2; }
+@keyframes lpulse { to { box-shadow: 0 0 0 4px #fff, 0 0 12px 4px var(--c); transform: translate(-50%, -60%) scale(var(--sc, 1)); } }
+.ltok.home { width: calc(100% / 15 * .6); }
+.ltok[hidden] { display: none; }
+.lseats { gap: 6px; }
+.lseat.on { box-shadow: 0 0 0 2px var(--c); }
+.lseat::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--c); }
+.ldice { font-size: 48px; line-height: 1; width: 56px; text-align: center; color: var(--c, #fff); }
+.ldice.spin { animation: ldspin .1s linear infinite; }
+@keyframes ldspin { to { transform: rotate(90deg); } }
+.lroll { background: var(--c); color: #fff; border: none; min-width: 190px; }
+.lroll:disabled { opacity: .55; }

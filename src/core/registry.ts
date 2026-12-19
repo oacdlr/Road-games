@@ -21,6 +21,7 @@ import sudoku from '../games/sudoku/meta';
 import snake from '../games/snake/meta';
 import solitaire from '../games/solitaire/meta';
 import dominoes from '../games/dominoes/meta';
+import ludo from '../games/ludo/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -28,6 +29,7 @@ export const GAMES: RegistryEntry[] = [
   { ...connect4, load: () => import('../games/connect4/index') },
   { ...checkers, load: () => import('../games/checkers/index') },
   { ...reversi, load: () => import('../games/reversi/index') },
+  { ...ludo, load: () => import('../games/ludo/index') },
   { ...mancala, load: () => import('../games/mancala/index') },
   { ...tictactoe, load: () => import('../games/tictactoe/index') },
   { ...solitaire, load: () => import('../games/solitaire/index') },
