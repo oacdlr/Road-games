@@ -15,6 +15,7 @@ import battleship from '../games/battleship/meta';
 import tictactoe from '../games/tictactoe/meta';
 import reversi from '../games/reversi/meta';
 import checkers from '../games/checkers/meta';
+import mancala from '../games/mancala/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -22,6 +23,7 @@ export const GAMES: RegistryEntry[] = [
   { ...connect4, load: () => import('../games/connect4/index') },
   { ...checkers, load: () => import('../games/checkers/index') },
   { ...reversi, load: () => import('../games/reversi/index') },
+  { ...mancala, load: () => import('../games/mancala/index') },
   { ...tictactoe, load: () => import('../games/tictactoe/index') },
   { ...g2048, load: () => import('../games/g2048/index') },
 ];

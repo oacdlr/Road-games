@@ -1,0 +1,25 @@
+.mboard { display: flex; flex-direction: column; gap: 2.5%; padding: 4%; border-radius: 28px; background: linear-gradient(160deg, #a0663a, #6e4022); box-shadow: inset 0 2px 0 #ffffff22, 0 10px 30px #0009; }
+.mmid { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 6%; min-height: 0; }
+.mcol { display: grid; grid-template-rows: repeat(6, 1fr); gap: 4%; min-height: 0; }
+.mpit { position: relative; border: none; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #4a2a14, #5e3720 70%); box-shadow: inset 0 4px 10px #000a; padding: 0; min-height: 0; container-type: size; }
+.mpit.store { flex: 0 0 15%; border-radius: 999px; }
+.mpit.legal { box-shadow: inset 0 4px 10px #000a, 0 0 0 3px #ffd166; }
+.mpit.hot { animation: mhot .25s ease-out; }
+@keyframes mhot { 50% { box-shadow: inset 0 4px 10px #000a, 0 0 0 4px #fff; } }
+.mdots { position: absolute; inset: 8%; }
+.mcol > .mpit { background: transparent; box-shadow: none; border-radius: 16px; }
+.mcol > .mpit .mdots { inset: auto; left: 50%; top: 50%; height: 96%; aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, #4a2a14, #5e3720 70%); box-shadow: inset 0 4px 10px #000a; }
+.mcol > .mpit.legal { box-shadow: none; }
+.mcol > .mpit.legal .mdots { box-shadow: inset 0 4px 10px #000a, 0 0 0 3px #ffd166; }
+.mcol > .mpit:active .mdots { filter: brightness(1.3); }
+.mcol > .mpit .mnum { right: 50%; transform: translateX(160%); }
+.mdots i { position: absolute; width: 16cqmin; height: 16cqmin; border-radius: 50%; transform: translate(-50%, -50%); box-shadow: inset -1px -2px 2px #0006; }
+.mpit.store .mdots i { width: 16cqh; height: 16cqh; }
+.mnum { position: absolute; right: 6%; bottom: 2%; font-weight: 800; font-size: 13px; color: #fff; text-shadow: 0 1px 2px #000; background: #0006; border-radius: 8px; padding: 0 5px; }
+.mpit.store .mnum { right: 50%; transform: translateX(50%); bottom: auto; top: 50%; margin-top: -10px; font-size: 18px; }
+.mp0::before, .mp1::before { content: ''; width: 12px; height: 12px; border-radius: 4px; }
+.mp0::before { background: #ffd166; }
+.mp1::before { background: #4cc9f0; }
+.mpit.s0.store { box-shadow: inset 0 4px 10px #000a, 0 0 0 2px #ffd16688; }
+.mpit.s1.store { box-shadow: inset 0 4px 10px #000a, 0 0 0 2px #4cc9f088; }
