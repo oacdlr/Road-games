@@ -209,3 +209,6 @@ body.in-game { user-select: none; -webkit-user-select: none; -webkit-touch-callo
   .lsplit > .side { width: 28%; justify-content: center; }
   .lsplit > .side .game-bar { flex-direction: column; }
 }
+
+.svg-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.12em; }
+.svg-icon svg { width: 100%; height: 100%; display: block; }

@@ -1,0 +1,23 @@
+.dopps { display: flex; gap: 6px; justify-content: center; padding: 4px 8px; flex-wrap: wrap; }
+.dopp { background: var(--panel); border-radius: 12px; padding: 6px 10px; display: flex; flex-direction: column; align-items: center; min-width: 92px; font-size: 13px; }
+.dopp.on { box-shadow: 0 0 0 2px var(--accent2); }
+.dbacks { color: #e9c46a; letter-spacing: -1px; font-size: 12px; min-height: 16px; }
+.dopp small { color: var(--muted); }
+.dline { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 3px; padding: 10px; margin: 4px 8px; border-radius: 16px; background: radial-gradient(ellipse at 50% 40%, #2a6b4f, #173f2f 80%); touch-action: pan-y; }
+.dempty { align-self: center; }
+.dtile svg { display: block; width: 100%; height: 100%; }
+.dtile svg rect { fill: #fbf7ee; stroke: #2a2a3a; stroke-width: 2; }
+.dtile svg line { stroke: #6b6b7a; stroke-width: 2; }
+.dtile svg g { fill: #1b1d2e; }
+.dtile.line { width: 60px; height: 30px; align-self: center; }
+.dtile.line.v { width: 30px; height: 60px; }
+.dtile.line.mine svg rect { fill: #fff6dc; }
+.dtile.endL, .dtile.endR { filter: drop-shadow(0 0 4px #ffd166); }
+.dbone { text-align: center; }
+.dact { display: flex; justify-content: center; min-height: 0; padding: 2px; }
+.dact:empty { display: none; }
+.dhand { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; padding: 6px 8px 12px; }
+.dtile.hand { width: 40px; height: 80px; border: none; padding: 0; background: none; border-radius: 8px; transition: transform .1s; }
+.dtile.hand:disabled { opacity: .55; }
+.dtile.hand.ok { transform: translateY(-6px); filter: drop-shadow(0 0 6px #ffd166); }
+.dtile.hand.ok svg rect { stroke: #ffd166; stroke-width: 3; }

@@ -1,4 +1,4 @@
-import { h, clear } from './dom';
+import { h, clear, iconNode } from './dom';
 import { settings, recents } from './settings';
 import { saves, storage } from './storage';
 import { recordEnd } from './stats';
@@ -29,7 +29,7 @@ export function openGame(root: HTMLElement, meta: GameMeta, mod: GameModule, wan
     'header',
     { class: 'topbar' },
     btn('←', 'Back to hub', () => exit()),
-    h('div', { class: 'tb-mid' }, h('div', { class: 'tb-title' }, `${meta.icon} ${meta.title}`), statusEl),
+    h('div', { class: 'tb-mid' }, h('div', { class: 'tb-title' }, iconNode(meta.icon), ` ${meta.title}`), statusEl),
     btn('?', 'How to play', () => showHelp()),
     btn('⏸', 'Pause menu', () => showPause()),
   );

@@ -20,6 +20,7 @@ import minesweeper from '../games/minesweeper/meta';
 import sudoku from '../games/sudoku/meta';
 import snake from '../games/snake/meta';
 import solitaire from '../games/solitaire/meta';
+import dominoes from '../games/dominoes/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -30,6 +31,7 @@ export const GAMES: RegistryEntry[] = [
   { ...mancala, load: () => import('../games/mancala/index') },
   { ...tictactoe, load: () => import('../games/tictactoe/index') },
   { ...solitaire, load: () => import('../games/solitaire/index') },
+  { ...dominoes, load: () => import('../games/dominoes/index') },
   { ...g2048, load: () => import('../games/g2048/index') },
   { ...minesweeper, load: () => import('../games/minesweeper/index') },
   { ...sudoku, load: () => import('../games/sudoku/index') },

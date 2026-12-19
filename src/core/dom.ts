@@ -182,3 +182,14 @@ export function mulberry32(seed: number): () => number {
     return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
   };
 }
+
+/** Game icons are emoji or an inline SVG string. */
+export function iconNode(icon: string): Node {
+  if (icon.trim().startsWith('<svg')) {
+    const span = document.createElement('span');
+    span.className = 'svg-icon';
+    span.innerHTML = icon;
+    return span;
+  }
+  return document.createTextNode(icon);
+}

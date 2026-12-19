@@ -1,4 +1,4 @@
-import { h, clear } from '../core/dom';
+import { h, clear, iconNode } from '../core/dom';
 import { GAMES, CATEGORIES, type RegistryEntry } from '../core/registry';
 import { favorites, recents, settings } from '../core/settings';
 import { saves, storage } from '../core/storage';
@@ -79,7 +79,7 @@ export function renderHub(root: HTMLElement, play: (id: string, resume: boolean)
           onpointerdown: () => prefetch(g),
           onclick: () => start(g, hasSave),
         },
-        h('div', { class: 'card-icon', 'aria-hidden': 'true' }, g.icon),
+        h('div', { class: 'card-icon', 'aria-hidden': 'true' }, iconNode(g.icon)),
         h('div', { class: 'card-title' }, g.title),
         h('div', { class: 'card-sub' }, statLine(g)),
         hasSave ? h('span', { class: 'badge' }, '▶ Continue') : null,
@@ -148,7 +148,7 @@ export function renderHub(root: HTMLElement, play: (id: string, resume: boolean)
               h(
                 'button',
                 { class: 'continue-btn', style: `--tint:${g.color}`, onpointerdown: () => prefetch(g), onclick: () => start(g, true) },
-                h('span', { class: 'ci', 'aria-hidden': 'true' }, g.icon),
+                h('span', { class: 'ci', 'aria-hidden': 'true' }, iconNode(g.icon)),
                 h('span', null, h('b', null, g.title), h('small', null, 'Resume game ▶')),
               ),
             ),
@@ -174,7 +174,7 @@ export function renderHub(root: HTMLElement, play: (id: string, resume: boolean)
               h(
                 'button',
                 { class: 'recent', style: `--tint:${g.color}`, 'aria-label': g.title, onpointerdown: () => prefetch(g), onclick: () => start(g, saves.has(g.id)) },
-                h('span', { 'aria-hidden': 'true' }, g.icon),
+                h('span', { 'aria-hidden': 'true' }, iconNode(g.icon)),
                 h('small', null, g.title),
               ),
             ),
