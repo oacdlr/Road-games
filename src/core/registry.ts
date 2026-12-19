@@ -16,6 +16,7 @@ import tictactoe from '../games/tictactoe/meta';
 import reversi from '../games/reversi/meta';
 import checkers from '../games/checkers/meta';
 import mancala from '../games/mancala/meta';
+import minesweeper from '../games/minesweeper/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -26,6 +27,7 @@ export const GAMES: RegistryEntry[] = [
   { ...mancala, load: () => import('../games/mancala/index') },
   { ...tictactoe, load: () => import('../games/tictactoe/index') },
   { ...g2048, load: () => import('../games/g2048/index') },
+  { ...minesweeper, load: () => import('../games/minesweeper/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];

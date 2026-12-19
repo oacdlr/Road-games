@@ -1,0 +1,10 @@
+.mgrid { display: grid; grid-template-columns: repeat(var(--w), 1fr); grid-template-rows: repeat(var(--h), 1fr); gap: 2px; container-type: size; }
+.mcell { display: grid; place-items: center; border-radius: 5px; background: linear-gradient(160deg, #4b5486, #353c68); box-shadow: inset 0 -2px 0 #0004; font-weight: 800; font-size: calc(100cqw / var(--w) * .5); user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.mcell:active:not(.open) { filter: brightness(1.25); }
+.mcell.open { background: #1c2140; box-shadow: none; }
+.mcell.mine { background: #5a2333; }
+.mcell.boom { background: #ff3b3b; animation: shake .3s; }
+.mcell.wrong { background: #6b5a1e; }
+.mcell.n1 { color: #4cc9f0; } .mcell.n2 { color: #06d6a0; } .mcell.n3 { color: #ff6b6b; } .mcell.n4 { color: #c77dff; }
+.mcell.n5 { color: #f4a259; } .mcell.n6 { color: #2ec4b6; } .mcell.n7 { color: #fff; } .mcell.n8 { color: #aaa; }
+.flagbtn.on { background: #ff6b6b; border-color: transparent; color: #fff; }
