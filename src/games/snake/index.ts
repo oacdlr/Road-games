@@ -75,8 +75,10 @@ export function create(ctx: GameContext): Game {
 
   function size() {
     if (!s) return;
-    const rect = wrapEl.getBoundingClientRect();
-    const cell = Math.floor(Math.min(rect.width / s.w, rect.height / s.h));
+    const cs = getComputedStyle(wrapEl);
+    const availW = wrapEl.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    const availH = wrapEl.clientHeight - parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom);
+    const cell = Math.max(4, Math.floor(Math.min(availW / s.w, availH / s.h)));
     const dpr = window.devicePixelRatio || 1;
     canvas.style.width = `${cell * s.w}px`;
     canvas.style.height = `${cell * s.h}px`;

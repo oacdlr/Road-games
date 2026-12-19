@@ -1,4 +1,4 @@
-.swrap { flex: 1; min-height: 0; display: grid; place-items: center; padding: 6px; }
+.swrap { flex: 1; min-height: 0; min-width: 0; display: grid; place-items: center; padding: 6px; overflow: hidden; }
 .scanvas { border-radius: 12px; box-shadow: 0 8px 26px #0008; touch-action: none; }
 .sdpad { display: grid; grid-template-columns: repeat(3, 64px); grid-template-rows: repeat(2, 52px); gap: 6px; justify-content: center; padding: 6px 0 12px; grid-template-areas: '. up .' 'left down right'; }
 .sdpad[hidden] { display: none; }

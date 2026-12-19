@@ -15,10 +15,20 @@ home screen, and every game works on the bus with no connection.
 <!-- GAMES:START -->
 | Game | Category | Modes |
 | --- | --- | --- |
-| ♞ Chess | Board | vs AI (easy/medium/hard, in a Web Worker) · pass & play |
-| 🚢 Sea Battle | Board | vs AI (3 levels) · pass & play with hidden boards |
-| 🔴 Four in a Row | Board | vs AI (minimax, 3 levels) · pass & play |
-| 🔢 2048 | Puzzle | solo (3×3 / 4×4 / 5×5) |
+| ♞ Chess | Board | vs AI (easy/medium/hard, 0x88 engine in a Web Worker) · pass & play |
+| 🚢 Sea Battle | Board | vs AI (random / hunt-target / probability map) · pass & play with hidden boards |
+| 🔴 Four in a Row | Board | vs AI (minimax) · pass & play |
+| 👑 Checkers | Board | vs AI · pass & play (forced captures, multi-jumps, kings) |
+| ⚫ Reversi | Board | vs AI (endgame solver on hard) · pass & play |
+| 🎲 Ludo | Board | 2–4 players, any mix of people and AI |
+| 🥜 Mancala | Board | vs AI · pass & play (Kalah rules) |
+| ❌ Tic-Tac-Toe | Board | Classic 3×3 and Ultimate 9×9 · vs AI · pass & play |
+| 🃏 Solitaire | Cards & Tiles | Klondike, draw 1 / draw 3, tap-to-move + drag |
+| 🁫 Dominoes | Cards & Tiles | Draw game vs 1–3 AI, match to 50/100 |
+| 🔢 2048 | Puzzle | 3×3 / 4×4 / 5×5 |
+| 💣 Minesweeper | Puzzle | 3 sizes, long-press to flag, chording, best times |
+| 9️⃣ Sudoku | Puzzle | Generator with 4 levels (unique solutions), notes, hints |
+| 🐍 Snake | Arcade | Swipe or D-pad, wrap/walls, 3 speeds |
 <!-- GAMES:END -->
 
 ## Develop
