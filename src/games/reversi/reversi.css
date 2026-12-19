@@ -1,0 +1,12 @@
+.rboard { display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); gap: 2px; padding: 2px; background: #0b4d3f; border-radius: 12px; box-shadow: 0 8px 26px #0008; }
+.rcell { border: none; background: #138a6b; border-radius: 3px; position: relative; padding: 0; }
+.rcell.legal::after { content: ''; position: absolute; inset: 36%; border-radius: 50%; background: #ffffff44; }
+.rcell.last { background: #1aa47f; }
+.rdisc { position: absolute; inset: 9%; border-radius: 50%; transition: background .25s; }
+.rdisc.p1 { background: radial-gradient(circle at 35% 30%, #555b75, #15172a 70%); box-shadow: 0 2px 3px #0008; }
+.rdisc.p2 { background: radial-gradient(circle at 35% 30%, #ffffff, #cfd3e8 70%); box-shadow: 0 2px 3px #0008; }
+.rdisc.flip { animation: rflip .35s ease-in-out; }
+@keyframes rflip { 0% { transform: scaleX(1); } 50% { transform: scaleX(0.05); } 100% { transform: scaleX(1); } }
+.rp::before { content: ''; width: 14px; height: 14px; border-radius: 50%; }
+.rp.p1::before { background: #15172a; border: 1px solid #fff6; }
+.rp.p2::before { background: #fff; }
