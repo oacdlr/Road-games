@@ -1,0 +1,22 @@
+.sgrid { display: grid; grid-template-columns: repeat(9, 1fr); grid-template-rows: repeat(9, 1fr); gap: 1px; background: #4a5390; border: 2px solid #4a5390; border-radius: 10px; overflow: hidden; container-type: size; }
+.sgrid { position: relative; }
+.sboxes { position: absolute; inset: 0; pointer-events: none;
+  background-image: linear-gradient(90deg, transparent calc(33.333% - 1.5px), #8b95d6 calc(33.333% - 1.5px), #8b95d6 calc(33.333% + 1.5px), transparent calc(33.333% + 1.5px), transparent calc(66.666% - 1.5px), #8b95d6 calc(66.666% - 1.5px), #8b95d6 calc(66.666% + 1.5px), transparent calc(66.666% + 1.5px)),
+    linear-gradient(180deg, transparent calc(33.333% - 1.5px), #8b95d6 calc(33.333% - 1.5px), #8b95d6 calc(33.333% + 1.5px), transparent calc(33.333% + 1.5px), transparent calc(66.666% - 1.5px), #8b95d6 calc(66.666% - 1.5px), #8b95d6 calc(66.666% + 1.5px), transparent calc(66.666% + 1.5px)); }
+.scell { border: none; padding: 0; background: #1b2140; color: #8fd3ff; font-size: 6.4cqw; font-weight: 600; display: grid; place-items: center; position: relative; }
+.scell.given { color: var(--text); font-weight: 800; }
+.scell.peer { background: #232a52; }
+.scell.same { background: #33407a; }
+.scell.sel { background: #4b5ab0; }
+.scell.bad { color: #ff6b6b; background: #4a1f2c; }
+.snotes { position: absolute; inset: 4%; display: grid; grid-template-columns: repeat(3, 1fr); font-size: 2.6cqw; color: var(--muted); font-weight: 600; line-height: 1; place-items: center; }
+.spad { display: grid; grid-template-columns: repeat(9, 1fr); gap: 4px; padding: 6px 8px 0; }
+.sdig { min-height: 52px; border-radius: 10px; border: none; background: var(--panel2); font-size: 22px; font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.sdig small { font-size: 10px; color: var(--muted); margin-top: 2px; }
+.sdig:active { background: var(--accent); }
+.sdig.done { opacity: .3; }
+.btn.on { background: var(--accent); border-color: transparent; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .spad { grid-template-columns: repeat(3, 1fr); }
+  .sdig { min-height: 44px; }
+}
