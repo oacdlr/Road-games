@@ -1,0 +1,17 @@
+.kwrap { flex: 1; min-height: 0; padding: 4px 4px 8px; display: flex; }
+.ktable { position: relative; flex: 1; background: radial-gradient(ellipse at 50% 30%, #1f6b4f, #124233 75%); border-radius: 14px; overflow: hidden; touch-action: none; }
+.slot { position: absolute; width: var(--cw); height: var(--ch); border-radius: 7px; border: 2px dashed #ffffff30; color: #ffffff40; display: grid; place-items: center; font-size: calc(var(--cw) * .45); }
+.card { position: absolute; left: 0; top: 0; width: var(--cw); height: var(--ch); border-radius: 6px; transition: transform .18s ease-out; will-change: transform; touch-action: none; user-select: none; -webkit-user-select: none; }
+.ktable.noanim .card { transition: none; }
+.card.drag { transition: none; filter: drop-shadow(0 8px 10px #0008); }
+.cface, .cback { position: absolute; inset: 0; border-radius: 6px; backface-visibility: hidden; }
+.cface { background: #fdfdfd; box-shadow: 0 1px 2px #0006, inset 0 0 0 1px #0002; display: none; }
+.card.up .cface { display: block; }
+.card.up .cback { display: none; }
+.cback { background: repeating-linear-gradient(45deg, #5a4fcf 0 4px, #6c5ce7 4px 8px); box-shadow: inset 0 0 0 2px #fff, 0 1px 2px #0006; border: 1px solid #3a2f9f; }
+.card.red .cface { color: #d62839; }
+.card.black .cface { color: #1b1d2e; }
+.cr { position: absolute; left: 7%; top: 2%; font-weight: 800; font-size: calc(var(--cw) * .34); line-height: 1; letter-spacing: -1px; }
+.cs { position: absolute; right: 7%; top: 3%; font-size: calc(var(--cw) * .3); line-height: 1; }
+.cbig { position: absolute; left: 0; right: 0; bottom: 8%; text-align: center; font-size: calc(var(--cw) * .5); line-height: 1; font-weight: 700; }
+.card.shake { animation: shake .25s; }
