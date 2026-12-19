@@ -21,6 +21,7 @@ import sudoku from '../games/sudoku/meta';
 import snake from '../games/snake/meta';
 import solitaire from '../games/solitaire/meta';
 import sprout from '../games/sprout/meta';
+import kitchen from '../games/kitchen/meta';
 import dominoes from '../games/dominoes/meta';
 import ludo from '../games/ludo/meta';
 
@@ -40,6 +41,7 @@ export const GAMES: RegistryEntry[] = [
   { ...sudoku, load: () => import('../games/sudoku/index') },
   { ...snake, load: () => import('../games/snake/index') },
   { ...sprout, load: () => import('../games/sprout/index') },
+  { ...kitchen, load: () => import('../games/kitchen/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];
