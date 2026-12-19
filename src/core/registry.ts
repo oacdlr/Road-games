@@ -9,9 +9,13 @@ export interface RegistryEntry extends GameMeta {
  * (exporting `create`), then add one line below.
  */
 import chess from '../games/chess/meta';
+import connect4 from '../games/connect4/meta';
+import g2048 from '../games/g2048/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
+  { ...connect4, load: () => import('../games/connect4/index') },
+  { ...g2048, load: () => import('../games/g2048/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];

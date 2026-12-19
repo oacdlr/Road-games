@@ -1,0 +1,15 @@
+.c4board { display: grid; grid-template-columns: repeat(7, 1fr); grid-template-rows: repeat(6, 1fr); background: #3346b8; border-radius: 16px; padding: 2%; box-shadow: inset 0 -6px 0 #24318a, 0 10px 30px #0008; }
+.c4cell { position: relative; display: grid; place-items: center; }
+.c4cell::before { content: ''; position: absolute; inset: 7%; border-radius: 50%; background: var(--bg); box-shadow: inset 0 3px 6px #0009; }
+.disc { position: absolute; inset: 7%; border-radius: 50%; z-index: 1; }
+.disc.p1 { background: radial-gradient(circle at 35% 30%, #ff9aa8, #ff3b5c 60%, #c4213f); }
+.disc.p2 { background: radial-gradient(circle at 35% 30%, #fff0b8, #ffcd3c 60%, #d39a00); }
+.disc.drop { animation: c4drop calc(.12s + var(--fall) * .045s) cubic-bezier(.5, 0, 1, 1); }
+@keyframes c4drop { from { transform: translateY(calc(var(--fall) * -116%)); } to { transform: none; } }
+.disc.win { animation: c4win .6s ease-in-out infinite alternate; box-shadow: 0 0 0 4px #fff, 0 0 18px #fff; }
+@keyframes c4win { to { transform: scale(.85); } }
+.c4cols { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(7, 1fr); z-index: 2; }
+.c4col { border: none; background: transparent; border-radius: 10px; }
+.c4col:active { background: #ffffff14; }
+.c4p.p1::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #ff3b5c; }
+.c4p.p2::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: #ffcd3c; }
