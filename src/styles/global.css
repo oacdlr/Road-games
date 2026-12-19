@@ -200,3 +200,12 @@ body.in-game { user-select: none; -webkit-user-select: none; -webkit-touch-callo
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+/* Shared layout: side bars above/below the board in portrait, left/right of it in landscape. */
+.lsplit { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.lsplit > .side { display: flex; flex-direction: column; gap: 4px; flex: none; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .lsplit { flex-direction: row; }
+  .lsplit > .side { width: 28%; justify-content: center; }
+  .lsplit > .side .game-bar { flex-direction: column; }
+}

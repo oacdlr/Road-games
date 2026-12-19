@@ -1,0 +1,41 @@
+.bship-root { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+.bwrap { position: relative; }
+.bgrid { position: relative; width: 100%; height: 100%; display: grid; grid-template-columns: repeat(10, 1fr); grid-template-rows: repeat(10, 1fr);
+  background: linear-gradient(160deg, #15467a, #0d2b52); border-radius: 12px; overflow: hidden; box-shadow: 0 8px 26px #0008; container-type: size; }
+.bcell { border: none; padding: 0; background: transparent; box-shadow: inset 0 0 0 .5px #ffffff22; display: grid; place-items: center; font-size: 6.5cqw; position: relative; z-index: 2; }
+.bgrid.mine .bcell { font-size: 6.5cqw; }
+.bcell[data-s='miss']::after { content: ''; width: 26%; height: 26%; border-radius: 50%; background: #d8e9ff; opacity: .8; }
+.bcell[data-s='hit'] { background: #ff6b6b40; }
+.bcell.sunk { background: #ff3b3b70; }
+.enemy .bcell:not([data-s='']):not([data-s]) { }
+.enemy .bcell:active { background: #ffffff26; }
+.bgrid.locked .bcell { pointer-events: none; }
+.bships { position: absolute; inset: 0; pointer-events: none; z-index: 1; }
+.place .bships { z-index: 3; }
+.bship { position: absolute; padding: 3px; pointer-events: auto; touch-action: none; }
+.bship::before { content: ''; position: absolute; inset: 3px; border-radius: 999px; background: linear-gradient(180deg, #c9d2e6, #8794b3); box-shadow: inset 0 -3px 0 #0003, 0 2px 6px #0006; }
+.bship.sel::before { box-shadow: 0 0 0 3px #ffd166, 0 2px 6px #0006; }
+.bship.lifted { opacity: .35; }
+.bship.ghost::before { background: #06d6a088; box-shadow: 0 0 0 2px #06d6a0; }
+.bship.ghost.bad::before { background: #ff6b6b88; box-shadow: 0 0 0 2px #ff6b6b; }
+.mine .bship, .enemy .bship { pointer-events: none; }
+.bship.sunk::before { background: linear-gradient(180deg, #7a3340, #4a1f2c); }
+.enemy .bship.sunk::before { background: transparent; box-shadow: 0 0 0 2px #ffb3b3; }
+.enemy .bship.revealed::before { background: #c9d2e655; }
+.btray { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; padding: 6px 10px; min-height: 60px; align-items: center; }
+.bchip { min-height: var(--tap); border-radius: 12px; border: 1px solid var(--line); background: var(--panel); display: flex; flex-direction: column; align-items: center; padding: 4px 10px; touch-action: none; }
+.bchip.sel { border-color: var(--accent2); box-shadow: 0 0 0 2px var(--accent2); }
+.bchip .bars { color: #c9d2e6; letter-spacing: -1px; font-size: 14px; line-height: 1; }
+.bchip small { font-size: 11px; color: var(--muted); }
+.bbottom { display: flex; gap: 12px; padding: 6px 12px 12px; align-items: center; justify-content: center; flex: none; }
+.bmini { width: clamp(110px, 24vh, 170px); aspect-ratio: 1; }
+.bside { display: flex; flex-direction: column; gap: 6px; }
+.bfleet { display: flex; flex-direction: column; gap: 3px; }
+.bfleet.row { flex-direction: row; gap: 8px; flex-wrap: wrap; }
+.bfs { color: #c9d2e6; letter-spacing: -1px; font-size: 13px; }
+.bfs.sunk { color: #ff6b6b; text-decoration: line-through; opacity: .6; }
+.bhead { padding: 4px 10px; }
+@media (orientation: landscape) and (max-height: 500px) {
+  .bship-root:has(.enemy) { flex-direction: row; }
+  .bbottom { flex-direction: column; }
+}

@@ -161,10 +161,14 @@ export function create(ctx: GameContext): Game {
       p1 = h('span', { class: 'pill c4p p1' });
       p2 = h('span', { class: 'pill c4p p2' });
       undoBtn = h('button', { class: 'btn small', onclick: undo }, '↶ Undo');
-      container.append(
-        h('div', { class: 'game-bar' }, p1, h('span', { class: 'muted' }, 'vs'), p2),
-        h('div', { class: 'fit' }, boardEl),
-        h('div', { class: 'game-bar bottom' }, undoBtn),
+      container.appendChild(
+        h(
+          'div',
+          { class: 'lsplit' },
+          h('div', { class: 'side' }, h('div', { class: 'game-bar' }, p1, h('span', { class: 'muted' }, 'vs'), p2)),
+          h('div', { class: 'fit' }, boardEl),
+          h('div', { class: 'side' }, h('div', { class: 'game-bar bottom' }, undoBtn)),
+        ),
       );
       const saved = ctx.resume ? ctx.loadSave<Saved>() : null;
       if (saved) {

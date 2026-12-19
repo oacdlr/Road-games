@@ -11,9 +11,11 @@ export interface RegistryEntry extends GameMeta {
 import chess from '../games/chess/meta';
 import connect4 from '../games/connect4/meta';
 import g2048 from '../games/g2048/meta';
+import battleship from '../games/battleship/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
+  { ...battleship, load: () => import('../games/battleship/index') },
   { ...connect4, load: () => import('../games/connect4/index') },
   { ...g2048, load: () => import('../games/g2048/index') },
 ];

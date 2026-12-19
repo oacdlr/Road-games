@@ -172,10 +172,14 @@ export function create(ctx: GameContext): Game {
       undoBtn = h('button', { class: 'btn small', onclick: undo }, '↶ Undo');
       boardEl = h('div', { class: 'b2048 sq' });
       const fit = h('div', { class: 'fit' }, boardEl);
-      container.append(
-        h('div', { class: 'game-bar' }, h('span', { class: 'pill' }, 'Score ', scoreEl), h('span', { class: 'pill' }, '🏆 ', bestEl), undoBtn),
-        fit,
-        h('div', { class: 'game-bar bottom muted small' }, 'Swipe anywhere to move'),
+      container.appendChild(
+        h(
+          'div',
+          { class: 'lsplit' },
+          h('div', { class: 'side' }, h('div', { class: 'game-bar' }, h('span', { class: 'pill' }, 'Score ', scoreEl), h('span', { class: 'pill' }, '🏆 ', bestEl), undoBtn)),
+          fit,
+          h('div', { class: 'side' }, h('div', { class: 'game-bar bottom muted small' }, 'Swipe anywhere to move')),
+        ),
       );
       disposers.push(onSwipe(container, doMove), onArrowKeys(doMove));
       const saved = ctx.resume ? ctx.loadSave<Saved>() : null;

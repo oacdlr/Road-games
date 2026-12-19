@@ -302,20 +302,24 @@ export function create(ctx: GameContext): Game {
 
   return {
     mount(container) {
-      root = h('div', { class: 'chess' });
+      root = h('div', { class: 'chess lsplit' });
       boardEl = h('div', { class: 'cboard sq' });
       topInfo = h('div', { class: 'pill cinfo' });
       bottomInfo = h('div', { class: 'pill cinfo' });
       undoBtn = h('button', { class: 'btn small', onclick: undo }, '↶ Undo');
       root.append(
-        h('div', { class: 'game-bar' }, topInfo),
+        h('div', { class: 'side' }, h('div', { class: 'game-bar' }, topInfo)),
         h('div', { class: 'fit' }, boardEl),
-        h('div', { class: 'game-bar' }, bottomInfo),
         h(
           'div',
-          { class: 'game-bar bottom' },
-          undoBtn,
-          h('button', { class: 'btn small', onclick: () => { flipped = !flipped; render(); save(); } }, '⇅ Flip'),
+          { class: 'side' },
+          h('div', { class: 'game-bar' }, bottomInfo),
+          h(
+            'div',
+            { class: 'game-bar bottom' },
+            undoBtn,
+            h('button', { class: 'btn small', onclick: () => { flipped = !flipped; render(); save(); } }, '⇅ Flip'),
+          ),
         ),
       );
       container.appendChild(root);

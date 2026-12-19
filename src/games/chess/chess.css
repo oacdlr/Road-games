@@ -1,4 +1,3 @@
-.chess { display: flex; flex-direction: column; flex: 1; min-height: 0; }
 .cboard { display: grid; grid-template-columns: repeat(8, 1fr); grid-template-rows: repeat(8, 1fr); border-radius: 10px; overflow: hidden; box-shadow: 0 8px 30px #0008; }
 .csq { position: relative; border: none; padding: 0; display: grid; place-items: center; container-type: size; }
 .csq.light { background: #e3e6f8; }
@@ -15,7 +14,8 @@
 .csq .coord { position: absolute; font-size: 9px; font-weight: 700; color: #20223a99; pointer-events: none; }
 .csq .coord.r { left: 2px; top: 1px; }
 .csq .coord.f { right: 3px; bottom: 0; }
-.cinfo { min-width: 220px; justify-content: flex-start; }
+.cinfo { min-width: 200px; justify-content: flex-start; }
+@media (orientation: landscape) and (max-height: 560px) { .cinfo { min-width: 0; width: 100%; flex-wrap: wrap; } }
 .cinfo .dot { width: 12px; height: 12px; border-radius: 50%; border: 1px solid #fff8; }
 .cinfo .dot.w { background: #fff; }
 .cinfo .dot.b { background: #20223a; }
