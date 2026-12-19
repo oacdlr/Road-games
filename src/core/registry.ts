@@ -20,6 +20,7 @@ import minesweeper from '../games/minesweeper/meta';
 import sudoku from '../games/sudoku/meta';
 import snake from '../games/snake/meta';
 import solitaire from '../games/solitaire/meta';
+import sprout from '../games/sprout/meta';
 import dominoes from '../games/dominoes/meta';
 import ludo from '../games/ludo/meta';
 
@@ -38,6 +39,7 @@ export const GAMES: RegistryEntry[] = [
   { ...minesweeper, load: () => import('../games/minesweeper/index') },
   { ...sudoku, load: () => import('../games/sudoku/index') },
   { ...snake, load: () => import('../games/snake/index') },
+  { ...sprout, load: () => import('../games/sprout/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];
