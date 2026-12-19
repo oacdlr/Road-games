@@ -12,11 +12,13 @@ import chess from '../games/chess/meta';
 import connect4 from '../games/connect4/meta';
 import g2048 from '../games/g2048/meta';
 import battleship from '../games/battleship/meta';
+import tictactoe from '../games/tictactoe/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
   { ...battleship, load: () => import('../games/battleship/index') },
   { ...connect4, load: () => import('../games/connect4/index') },
+  { ...tictactoe, load: () => import('../games/tictactoe/index') },
   { ...g2048, load: () => import('../games/g2048/index') },
 ];
 

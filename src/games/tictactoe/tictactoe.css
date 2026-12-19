@@ -1,0 +1,21 @@
+.ttt { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); }
+.ttt.classic { gap: 3%; }
+.ttt.ultimate { gap: 2.2%; }
+.tcell { border: none; border-radius: 14px; background: var(--panel); padding: 12%; display: grid; place-items: center; color: var(--text); }
+.tcell svg { width: 100%; height: 100%; }
+.tcell.m1 { color: #4cc9f0; }
+.tcell.m2 { color: #ff8fab; }
+.tcell.last { background: var(--panel2); }
+.tcell.win { background: #06d6a033; animation: c4win .5s ease-in-out infinite alternate; }
+.tcell:active:not(:disabled) { background: var(--panel2); }
+.ultimate .tcell { border-radius: 5px; padding: 14%; background: #1f2648; }
+.ultimate .tcell.last { background: #3a4680; }
+.ultimate .tcell:disabled { opacity: 1; cursor: default; }
+.tbig { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(3, 1fr); gap: 5%; padding: 5%; border-radius: 10px; background: #151a33; transition: box-shadow .2s, background .2s; }
+.tbig.active { background: #2b2f63; box-shadow: 0 0 0 2px var(--accent2); }
+.tbig.won .tcell, .tbig.drawn .tcell { opacity: .3; }
+.tbig.winline { background: #06d6a033; }
+.tclaim { position: absolute; inset: 8%; pointer-events: none; display: grid; place-items: center; }
+.tclaim.m1 { color: #4cc9f0; }
+.tclaim.m2 { color: #ff8fab; }
+.tclaim svg { width: 100%; height: 100%; filter: drop-shadow(0 2px 6px #000a); }
