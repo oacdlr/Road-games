@@ -1,0 +1,32 @@
+.hroot { display: flex; flex-direction: column; flex: 1; min-height: 0; padding: 6px 4px calc(6px + env(safe-area-inset-bottom)); gap: 6px; --cw: 54px; --ch: 76px; }
+.hnorth { display: flex; justify-content: center; }
+.hmid { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+.hseat { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 8px; border-radius: 12px; background: #0003; min-width: 70px; }
+.hseat b { font-size: 13px; white-space: nowrap; }
+.hseat small { font-size: 11px; color: #ffffffb8; white-space: nowrap; }
+.hseat.on { box-shadow: 0 0 0 2px #ffd166; background: #ffd16630; }
+.htable { position: relative; flex: 1; height: min(100%, 230px); max-width: 220px; }
+.htable .htc { position: absolute; left: 50%; top: 50%; transition: transform .3s; animation: pcpop .2s ease-out; }
+.htable .hp0 { transform: translate(-50%, -10%); }
+.htable .hp1 { transform: translate(-115%, -55%) rotate(-6deg); }
+.htable .hp2 { transform: translate(-50%, -100%); }
+.htable .hp3 { transform: translate(15%, -55%) rotate(6deg); }
+.htable.hsweep0 .htc { transform: translate(-50%, 140%) scale(.5); opacity: 0; transition: all .3s; }
+.htable.hsweep1 .htc { transform: translate(-300%, -50%) scale(.5); opacity: 0; transition: all .3s; }
+.htable.hsweep2 .htc { transform: translate(-50%, -260%) scale(.5); opacity: 0; transition: all .3s; }
+.htable.hsweep3 .htc { transform: translate(200%, -50%) scale(.5); opacity: 0; transition: all .3s; }
+.hbar { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 36px; }
+.hhand { display: flex; justify-content: center; padding: 14px 6px 2px; }
+.hhand .pc { margin-left: calc(min(0px, (100vw - 16px - var(--cw) * var(--n)) / max(1, var(--n) - 1))); transition: transform .15s; }
+.hhand .pc:first-child { margin-left: 0; }
+.hhand .pc.hsel { transform: translateY(-14px); box-shadow: 0 0 0 2px #ffd166, 0 4px 8px #0008; }
+.hroot.myturn .hhand .pc.hok { transform: translateY(-8px); }
+.hlast { display: flex; justify-content: center; gap: 6px; --cw: 50px; --ch: 70px; }
+.hlast > div { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .hroot { --cw: 44px; --ch: 62px; gap: 2px; padding-top: 2px; }
+  .hseat { padding: 3px 8px; }
+  .hbar { min-height: 28px; }
+  .hhand { padding-top: 10px; }
+  .htable { height: 100%; }
+}
