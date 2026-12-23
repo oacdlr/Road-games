@@ -1,0 +1,8 @@
+.mmboard { border-radius: 14px; box-shadow: 0 8px 24px #0008; }
+.mmsvg { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.mmsvg .mmtarget { animation: mmpulse 1s infinite alternate; }
+.mmsvg .mmremove { animation: mmpulse .5s infinite alternate; }
+.mmsvg .mmsrc { stroke: #ffd16688; }
+@keyframes mmpulse { to { opacity: .55; } }
+.mmp.p1.on { background: #f4f1ea; color: #222; }
+.mmp.p2.on { background: #e63946; color: #fff; }

@@ -28,6 +28,7 @@ import ludo from '../games/ludo/meta';
 import backgammonMeta from '../games/backgammon/meta';
 import dotsMeta from '../games/dots/meta';
 import gomokuMeta from '../games/gomoku/meta';
+import morrisMeta from '../games/morris/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -50,6 +51,7 @@ export const GAMES: RegistryEntry[] = [
   { ...backgammonMeta, load: () => import('../games/backgammon/index') },
   { ...dotsMeta, load: () => import('../games/dots/index') },
   { ...gomokuMeta, load: () => import('../games/gomoku/index') },
+  { ...morrisMeta, load: () => import('../games/morris/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];
