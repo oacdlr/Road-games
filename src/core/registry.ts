@@ -30,6 +30,7 @@ import dotsMeta from '../games/dots/meta';
 import gomokuMeta from '../games/gomoku/meta';
 import morrisMeta from '../games/morris/meta';
 import freecellMeta from '../games/freecell/meta';
+import spiderMeta from '../games/spider/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -54,6 +55,7 @@ export const GAMES: RegistryEntry[] = [
   { ...gomokuMeta, load: () => import('../games/gomoku/index') },
   { ...morrisMeta, load: () => import('../games/morris/index') },
   { ...freecellMeta, load: () => import('../games/freecell/index') },
+  { ...spiderMeta, load: () => import('../games/spider/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];
