@@ -1,0 +1,11 @@
+.fcroot { display: flex; flex-direction: column; flex: 1; min-height: 0; padding: 6px 4px 0; gap: 8px; }
+.fctop { display: flex; justify-content: space-between; gap: 4px; padding: 0 2px; }
+.fctop .pslot { position: relative; }
+.fctop .pslot > .pc { position: absolute; left: -2px; top: -2px; }
+.fcfound { border-style: solid; border-color: #ffffff22; background: #ffffff08; }
+.fccell { background: #00000022; }
+.fctab { flex: 1; min-height: 0; display: flex; justify-content: space-between; gap: 4px; padding: 0 2px; }
+.fccol { display: flex; flex-direction: column; align-items: center; min-height: var(--ch); flex: 1; }
+.fcbar { padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+.fcroot.won .pc { animation: fcwin 1s ease-in-out infinite alternate; }
+@keyframes fcwin { to { transform: translateY(-6px) rotate(-3deg); } }
