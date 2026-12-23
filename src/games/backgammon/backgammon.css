@@ -1,0 +1,18 @@
+.bgboard { border-radius: 10px; overflow: hidden; box-shadow: 0 8px 24px #0008; }
+.bgsvg { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.bgsvg .bgdest { filter: brightness(1.35) drop-shadow(0 0 .08px #ffd166); stroke: #ffd166; stroke-width: .08; }
+.bgbar { gap: 8px; flex-wrap: wrap; justify-content: center; min-height: 52px; }
+.bgdice { display: flex; gap: 6px; min-width: 40px; }
+.bgdie { width: 38px; height: 38px; border-radius: 8px; background: #f4f1ea; display: grid; grid-template: repeat(3, 1fr) / repeat(3, 1fr); padding: 5px; box-shadow: 0 2px 0 #b9b2a2; }
+.bgdie.dark { background: #2b2d42; box-shadow: 0 2px 0 #11121c; }
+.bgdie i { width: 7px; height: 7px; border-radius: 50%; background: #222; place-self: center; grid-area: var(--a); }
+.bgdie.dark i { background: #f4f1ea; }
+.bgdie.used { opacity: .3; }
+/* pip positions per face */
+.bgdie[data-v="1"] i { grid-area: 2 / 2; }
+.bgdie[data-v="2"] i:nth-child(1) { grid-area: 1 / 1; } .bgdie[data-v="2"] i:nth-child(2) { grid-area: 3 / 3; }
+.bgdie[data-v="3"] i:nth-child(1) { grid-area: 1 / 1; } .bgdie[data-v="3"] i:nth-child(2) { grid-area: 2 / 2; } .bgdie[data-v="3"] i:nth-child(3) { grid-area: 3 / 3; }
+.bgdie[data-v="4"] i:nth-child(1) { grid-area: 1 / 1; } .bgdie[data-v="4"] i:nth-child(2) { grid-area: 1 / 3; } .bgdie[data-v="4"] i:nth-child(3) { grid-area: 3 / 1; } .bgdie[data-v="4"] i:nth-child(4) { grid-area: 3 / 3; }
+.bgdie[data-v="5"] i:nth-child(1) { grid-area: 1 / 1; } .bgdie[data-v="5"] i:nth-child(2) { grid-area: 1 / 3; } .bgdie[data-v="5"] i:nth-child(3) { grid-area: 2 / 2; } .bgdie[data-v="5"] i:nth-child(4) { grid-area: 3 / 1; } .bgdie[data-v="5"] i:nth-child(5) { grid-area: 3 / 3; }
+.bgdie[data-v="6"] i:nth-child(1) { grid-area: 1 / 1; } .bgdie[data-v="6"] i:nth-child(2) { grid-area: 2 / 1; } .bgdie[data-v="6"] i:nth-child(3) { grid-area: 3 / 1; } .bgdie[data-v="6"] i:nth-child(4) { grid-area: 1 / 3; } .bgdie[data-v="6"] i:nth-child(5) { grid-area: 2 / 3; } .bgdie[data-v="6"] i:nth-child(6) { grid-area: 3 / 3; }
+.bginfo { text-align: center; padding-bottom: 4px; }
