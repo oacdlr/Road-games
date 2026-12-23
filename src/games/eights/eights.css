@@ -1,0 +1,26 @@
+.c8root { display: flex; flex-direction: column; flex: 1; min-height: 0; padding: 8px 6px calc(8px + env(safe-area-inset-bottom)); gap: 8px; --cw: 62px; --ch: 87px; }
+.c8opps { display: flex; justify-content: space-around; gap: 6px; }
+.c8opp { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 8px; border-radius: 12px; background: #0002; --cw: 22px; --ch: 31px; min-width: 0; }
+.c8opp.on { background: #ffd16633; box-shadow: 0 0 0 2px #ffd166; }
+.c8opp b { font-size: 13px; }
+.c8opp small { font-size: 11px; color: #ffffffb0; }
+.c8fan { display: flex; height: 31px; }
+.c8fan .pc { margin-left: -14px; }
+.c8fan .pc:first-child { margin-left: 0; }
+.c8center { flex: 1; display: flex; align-items: center; justify-content: center; gap: 18px; min-height: 100px; --cw: 72px; --ch: 101px; }
+.c8pile { position: relative; border: none; background: none; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 4px; color: #fff; }
+.c8pile small { font-size: 11px; opacity: .7; }
+.c8suit { width: 44px; height: 44px; border-radius: 50%; background: #fbfaf5; color: #1b1d2e; display: grid; place-items: center; font-size: 26px; box-shadow: 0 2px 6px #0006; }
+.c8suit.red { color: #d62839; }
+.c8actions { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 36px; }
+.c8hand { display: flex; justify-content: center; padding: 14px 8px 4px; min-height: calc(var(--ch) + 22px); }
+.c8hand .pc { margin-left: calc(min(0px, (100vw - 24px - var(--cw) * var(--n)) / max(1, var(--n) - 1))); transition: transform .15s; }
+.c8hand .pc:first-child { margin-left: 0; }
+.c8root.myturn .c8hand .pc.c8ok { transform: translateY(-12px); box-shadow: 0 0 0 2px #06d6a0, 0 4px 8px #0008; }
+.c8hand .pc.c8new { outline: 3px solid #ffd166; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .c8root { --cw: 46px; --ch: 64px; gap: 4px; padding-top: 4px; }
+  .c8center { --cw: 52px; --ch: 73px; min-height: 0; }
+  .c8hand { padding-top: 12px; }
+  .c8actions { min-height: 24px; }
+}
