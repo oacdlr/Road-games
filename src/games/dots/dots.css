@@ -1,0 +1,7 @@
+.dbboard { background: var(--panel); border-radius: 14px; }
+.dbsvg { width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.dbsvg .dblast { filter: drop-shadow(0 0 .06px #fff); }
+.dbsvg .dbbox { animation: dbpop .3s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes dbpop { from { transform: scale(.3); opacity: 0; } }
+.dbp.p1.on { background: #ff6b6b; color: #fff; }
+.dbp.p2.on { background: #4cc9f0; color: #0f1220; }
