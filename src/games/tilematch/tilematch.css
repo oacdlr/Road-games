@@ -1,0 +1,11 @@
+.tmwrap { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 4px; overflow: hidden; }
+.tmboard { position: relative; flex: none; }
+.tmtile { position: absolute; width: var(--tw); height: var(--th); padding: 0; border: none; border-radius: 6px; background: linear-gradient(180deg, #fffdf6, #efe7d2); box-shadow: 3px 3px 0 #b9ab88, 4px 4px 0 #7a6e55, 4px 5px 6px #0007; display: grid; place-items: center; font-size: calc(var(--tw) * .62); line-height: 1; transition: transform .12s, opacity .18s; filter: brightness(.72) saturate(.7); }
+.tmtile.free { filter: none; }
+.tmtile span { pointer-events: none; }
+.tmtile.sel { background: linear-gradient(180deg, #fff3b0, #ffd166); transform: translateY(-3px); box-shadow: 3px 3px 0 #c9a227, 4px 4px 0 #7a6e55, 0 0 0 3px #ffd166, 4px 6px 8px #0008; }
+.tmtile.hint { animation: tmhint .9s ease-in-out 2; }
+.tmtile.gone { opacity: 0; transform: scale(1.25); }
+.tmboard.shuffling .tmtile { animation: tmshuffle .45s ease-out; }
+@keyframes tmhint { 50% { box-shadow: 3px 3px 0 #b9ab88, 0 0 0 4px #06d6a0, 0 0 14px #06d6a0; } }
+@keyframes tmshuffle { 0% { transform: rotateY(90deg); } }
