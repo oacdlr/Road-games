@@ -1,0 +1,7 @@
+.pproot .fit { padding: 8px; }
+.ppsvg { width: 100%; height: 100%; display: block; touch-action: none; user-select: none; -webkit-user-select: none; background: #0b0c14; border-radius: 10px; }
+.ppgrid rect { fill: #1d1f30; }
+.pppipes polyline { filter: drop-shadow(0 0 .04px #0008); }
+.ppsvg circle { stroke: #0006; stroke-width: .03; transition: r .2s; }
+.ppsvg circle.ppdone { stroke: #fff; stroke-width: .05; }
+.pproot.ppwin .ppsvg { animation: pcpop .5s ease-out; box-shadow: 0 0 0 3px #06d6a0; }
