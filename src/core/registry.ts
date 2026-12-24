@@ -37,6 +37,7 @@ import nonogramMeta from '../games/nonogram/meta';
 import letterlockMeta from '../games/letterlock/meta';
 import pipesMeta from '../games/pipes/meta';
 import tilematchMeta from '../games/tilematch/meta';
+import bricksMeta from '../games/bricks/meta';
 
 export const GAMES: RegistryEntry[] = [
   { ...chess, load: () => import('../games/chess/index') },
@@ -68,6 +69,7 @@ export const GAMES: RegistryEntry[] = [
   { ...letterlockMeta, load: () => import('../games/letterlock/index') },
   { ...pipesMeta, load: () => import('../games/pipes/index') },
   { ...tilematchMeta, load: () => import('../games/tilematch/index') },
+  { ...bricksMeta, load: () => import('../games/bricks/index') },
 ];
 
 export const CATEGORIES: Category[] = ['Board', 'Cards & Tiles', 'Puzzle', 'Arcade', 'Action'];

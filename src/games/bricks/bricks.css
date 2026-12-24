@@ -1,0 +1,3 @@
+.bkroot { display: flex; flex: 1; min-height: 0; }
+.bkwrap { flex: 1; min-height: 0; min-width: 0; display: grid; place-items: center; padding: 4px; }
+.bkcanvas { border-radius: 10px; box-shadow: 0 6px 24px #0009; touch-action: none; user-select: none; -webkit-user-select: none; }
