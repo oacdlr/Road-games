@@ -1,0 +1,36 @@
+.llroot { display: flex; flex-direction: column; flex: 1; min-height: 0; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); gap: 8px; }
+.llgridwrap { flex: 1; min-height: 0; container-type: size; display: flex; align-items: center; justify-content: center; }
+.llgrid { display: flex; flex-direction: column; gap: 5px; --ts: min(62px, calc((100cqw - 24px) / 5), calc((100cqh - 30px) / 6)); }
+.llrow { display: flex; gap: 5px; }
+.lltile { width: var(--ts); height: var(--ts); border: 2px solid #ffffff26; border-radius: 6px; display: grid; place-items: center; font-weight: 800; font-size: calc(var(--ts) * .52); text-transform: uppercase; color: var(--text); }
+.lltile.filled { border-color: #ffffff70; }
+.lltile.pop { animation: llpop .1s ease-out; }
+.lltile.flip { animation: llflip .25s ease-in-out; }
+.lltile.hit { background: #2a9d5c; border-color: #2a9d5c; color: #fff; }
+.lltile.near { background: #d4a72c; border-color: #d4a72c; color: #fff; }
+.lltile.miss { background: #3a3d52; border-color: #3a3d52; color: #fffc; }
+.llrow.shake { animation: shake .35s; }
+.llrow.dance .lltile { animation: lldance .5s ease-in-out; }
+.llrow.dance .lltile:nth-child(2) { animation-delay: .08s; }
+.llrow.dance .lltile:nth-child(3) { animation-delay: .16s; }
+.llrow.dance .lltile:nth-child(4) { animation-delay: .24s; }
+.llrow.dance .lltile:nth-child(5) { animation-delay: .32s; }
+@keyframes llpop { 50% { transform: scale(1.1); } }
+@keyframes llflip { 50% { transform: rotateX(90deg); } }
+@keyframes lldance { 40% { transform: translateY(-14px); } 70% { transform: translateY(3px); } }
+.llkb { display: flex; flex-direction: column; gap: 6px; user-select: none; -webkit-user-select: none; }
+.llkrow { display: flex; justify-content: center; gap: 4px; }
+.llkey { flex: 1; max-width: 44px; min-width: 0; height: 52px; border: none; border-radius: 6px; background: #5a5e7a; color: #fff; font-weight: 700; font-size: 15px; padding: 0; touch-action: manipulation; }
+.llkey.wide { flex: 1.5; max-width: 68px; font-size: 11px; }
+.llkey:active { filter: brightness(1.3); }
+.llkey.hit { background: #2a9d5c; }
+.llkey.near { background: #d4a72c; }
+.llkey.miss { background: #2a2c3c; color: #ffffff70; }
+.llresult { text-align: center; }
+.llresult pre { font-size: 20px; line-height: 1.15; margin: 8px 0; font-family: inherit; }
+@media (orientation: landscape) and (max-height: 560px) {
+  .llroot { flex-direction: row; align-items: center; }
+  .llgridwrap { height: 100%; }
+  .llkb { flex: 1; }
+  .llkey { height: 46px; }
+}
