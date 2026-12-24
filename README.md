@@ -23,15 +23,30 @@ home screen, and every game works on the bus with no connection.
 | 🎲 Ludo | Board | 2–4 players, any mix of people and AI |
 | 🥜 Mancala | Board | vs AI · pass & play (Kalah rules) |
 | ❌ Tic-Tac-Toe | Board | Classic 3×3 and Ultimate 9×9 · vs AI · pass & play |
+| 🎲 Backgammon | Board | vs AI (easy/medium/hard) · pass & play · doubling cube, gammons |
+| 🔳 Dots & Boxes | Board | 3 board sizes · vs AI (chain-aware on hard) · pass & play |
+| ⚫ Five in a Row | Board | 11/13/15 boards · vs AI (threat search on hard) · pass & play |
+| ⭕ Nine Men's Morris | Board | vs AI (negamax) · pass & play · flying phase |
 | 🃏 Solitaire | Cards & Tiles | Klondike, draw 1 / draw 3, tap-to-move + drag |
 | 🁫 Dominoes | Cards & Tiles | Draw game vs 1–3 AI, match to 50/100 |
+| 🂡 FreeCell | Cards & Tiles | Numbered deals, supermoves, tap-to-move + drag, undo |
+| 🕷️ Spider | Cards & Tiles | 1 / 2 / 4 suits, hints, undo |
+| 🎴 Crazy Eights | Cards & Tiles | vs 1–3 AI, wild eights, single round or race to 100/200 |
+| ♥️ Hearts | Cards & Tiles | You + 3 AI, passing, shooting the moon, to 50/100 |
+| 🀄 Tile Match | Cards & Tiles | Stacked tile matching, 4 layouts, always-solvable deals, hint / shuffle / undo |
 | 🔢 2048 | Puzzle | 3×3 / 4×4 / 5×5 |
 | 💣 Minesweeper | Puzzle | 3 sizes, long-press to flag, chording, best times |
 | 9️⃣ Sudoku | Puzzle | Generator with 4 levels (unique solutions), notes, hints |
+| 🖼️ Pixel Logic | Puzzle | Nonograms 5×5 – 15×15, unique logic-solvable generator, daily puzzle |
+| 🔤 Letter Lock | Puzzle | Five-letter word guess, offline word list, daily word + endless, hard mode |
+| 🔗 Pipe Link | Puzzle | Connect the dots, generated levels on 5×5 – 9×9 grids |
 | 🐍 Snake | Arcade | Swipe or D-pad, wrap/walls, 3 speeds |
+| 🍓 Gem Swap | Arcade | Match-3: swipe swaps, striped / bomb / orb specials, 30 moves · 90 s · zen |
+| 🫧 Bubble Pop | Arcade | Aim-and-shoot with bounce guide, levels with a descending ceiling |
 | 🌼 Sprout Siege | Action | Lane defense: 10 levels, 7 defenders, 6 enemy types, boss wave |
 | 🍳 Kitchen Kerfuffle | Action | Cooking rush: chop / cook / plate / serve, 2½-min rounds, stars, 4 unlockable kitchens |
 | 🦔 Critter Clash | Action | Creature battler: 18 critters, 9 types, status effects, 8-trainer ladder, quick battle, secret-team pass & play |
+| 🧱 Brick Blitz | Action | Brick breaker: 20 levels, 6 power-ups, drag paddle |
 <!-- GAMES:END -->
 
 ## Develop
@@ -102,3 +117,10 @@ tests/                 Vitest specs for game rules
 The shell provides the top bar, the pause/restart/how-to/back-to-hub controls and the overlays.
 Use `ctx.save(state)` after each move, `ctx.loadSave()` when `ctx.resume` is true, and
 `ctx.reportEnd({ outcome, score })` when the game finishes.
+
+### Credits
+
+Letter Lock's word lists are derived from [SCOWL](http://wordlist.aspell.net/) (via the
+`wordlist-english` package), Copyright 2000-2016 Kevin Atkinson, used under its permissive licence.
+All game names, art and rules text in this repo are original; tiles and pieces are drawn with CSS,
+SVG, canvas or emoji.
