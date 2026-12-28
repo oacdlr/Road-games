@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-  // Relative base so the same build works on GitHub Pages sub-paths, Netlify and Vercel.
+  // Relative base so the same build works on Vercel, Netlify or any static sub-path.
   base: './',
   build: { target: 'es2020', chunkSizeWarningLimit: 600 },
   plugins: [

@@ -65,18 +65,12 @@ which is not a project dependency.
 ## Deploy (free)
 
 The build uses a relative base path (`base: './'`) and hash routing (`#/play/chess`), so `dist/`
-works from any sub-path with no server rewrites.
-
-**GitHub Pages**
-1. Push to GitHub and make `main` the default branch.
-2. In **Settings → Pages**, set **Source** to **GitHub Actions**.
-3. The included `.github/workflows/deploy.yml` tests, builds and publishes on every push to
-   `main`. Your arcade is then at `https://<user>.github.io/<repo>/`.
+works from any static host or sub-path with no server rewrites.
 
 **Netlify**: “Add new site → Import from Git”. `netlify.toml` already sets `npm run build` and
 the `dist` folder. You can also drag the `dist/` folder onto app.netlify.com/drop.
 
-**Vercel**: “Add New → Project”, import the repo, and deploy. `vercel.json` sets the build and
+**Vercel** (where this arcade is hosted): “Add New → Project”, import the repo, and deploy. `vercel.json` sets the build and
 output directory.
 
 **Install on your phone**: open the URL, then use *Share → Add to Home Screen* (iOS) or
